@@ -1,3 +1,3 @@
-# AD플레이어 (com.airportdiaries.app) – AdMob 승인 판매자
+# 말꾸 (com.airportdiaries.app) – AdMob 승인 판매자
 # AdMob 계정을 만든 뒤 아래 한 줄의 pub-…를 AdMob이 알려 주는 게시자 ID로 바꿔 주석(#)을 지웁니다.
 # google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
